@@ -1,0 +1,45 @@
+[
+  {
+    "nom": "pichu",
+    "types": [
+      "electric"
+    ],
+    "generation": "generation-ii"
+  },
+  {
+    "nom": "pikachu",
+    "types": [
+      "electric"
+    ],
+    "generation": "generation-i"
+  },
+  {
+    "nom": "kngaieng4",
+    "types": [],
+    "generation": "N/A"
+  },
+  {
+    "nom": "lucario",
+    "types": [
+      "fighting",
+      "steel"
+    ],
+    "generation": "generation-iv"
+  },
+  {
+    "nom": "lugia",
+    "types": [
+      "psychic",
+      "flying"
+    ],
+    "generation": "generation-ii"
+  },
+  {
+    "nom": "charizard",
+    "types": [
+      "fire",
+      "flying"
+    ],
+    "generation": "generation-i"
+  }
+]
